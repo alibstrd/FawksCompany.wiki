@@ -26,10 +26,10 @@ The features are :
 
 # Screencasts
 ## Client
-<a href="https://imgur.com/tuVSmqr"><img width="450" height="455" src="https://i.imgur.com/uMxFVGB.png" /></a>
-<a href="https://imgur.com/vu4OCrG"><img width="450" height="455" src="https://i.imgur.com/vu4OCrG.png" /></a>
-<a href="https://imgur.com/NCWkPEk"><img width="450" height="455" src="https://i.imgur.com/NCWkPEk.png" /></a> 
-<a href="https://media.giphy.com/media/lrba6wLrj9HNiVnaIw/giphy.gif"><img width="350" height="455" src="https://media.giphy.com/media/lrba6wLrj9HNiVnaIw/giphy.gif" /></a> 
+<a href="https://imgur.com/tuVSmqr"><img width="425" height="430" src="https://i.imgur.com/uMxFVGB.png" /></a>
+<a href="https://imgur.com/vu4OCrG"><img width="425" height="430" src="https://i.imgur.com/vu4OCrG.png" /></a>
+<a href="https://imgur.com/NCWkPEk"><img width="425" height="430" src="https://i.imgur.com/NCWkPEk.png" /></a> 
+<a href="https://media.giphy.com/media/lrba6wLrj9HNiVnaIw/giphy.gif"><img width="290" height="430" src="https://media.giphy.com/media/lrba6wLrj9HNiVnaIw/giphy.gif" /></a> 
 
 ***
 
