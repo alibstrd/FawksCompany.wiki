@@ -34,5 +34,5 @@ The features are :
 ***
 
 ## Admin
-<a href="https://imgur.com/GAUPQzC"><img width="600" height="615" src="https://i.imgur.com/GAUPQzC.png" /></a>
-<a href="https://media.giphy.com/media/jVGtd16QJWxKEDHzp3/giphy.gif"><img width="517" height="546" src="https://media.giphy.com/media/jVGtd16QJWxKEDHzp3/giphy.gif" /></a>
+<a href="https://imgur.com/GAUPQzC"><img width="425" height="430" src="https://i.imgur.com/GAUPQzC.png" /></a>
+<a href="https://media.giphy.com/media/jVGtd16QJWxKEDHzp3/giphy.gif"><img width="317" height="346" src="https://media.giphy.com/media/jVGtd16QJWxKEDHzp3/giphy.gif" /></a>
